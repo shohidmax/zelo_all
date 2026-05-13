@@ -1,0 +1,44 @@
+create an video and audio call app like messenger 
+bacend node js
+web frontend nextjs
+app frontend react native
+use webrtc for video and audio call
+use socket.io for real time communication
+database use mongodb   
+hd calling experiance with high quality audio and video
+10 users can join in one call at a time
+end to end encrypted 
+
+send a message to other user  in a call 
+
+
+
+
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyCkFdug6caqIWwatR0kjgSWb-7mQFG6isg",
+  authDomain: "zelo-e2663.firebaseapp.com",
+  projectId: "zelo-e2663",
+  storageBucket: "zelo-e2663.firebasestorage.app",
+  messagingSenderId: "96050326681",
+  appId: "1:96050326681:web:efea530a54da6fe3725c08",
+  measurementId: "G-YVHB3NBWWL"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
+
+
+MONGODB_URI=mongodb+srv://infoswasticnc_db_user:HXPwH3pShIIMQQBL@message.wxtqn2g.mongodb.net/?appName=message
+
+
+
+
